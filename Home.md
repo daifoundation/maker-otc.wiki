@@ -72,7 +72,7 @@ unlock an account](#unlocking).
 
 The balance shows the amount of ETH in your currently selected account. To pay for the [gas cost](https://github.com/MakerDAO/maker-otc#gas-costs) of any
 transaction, you should have a non-zero amount in your account. If not, buy some ether and send it to this address. Please note that you can't use this
-amount directly to trade with. To do so you would have to first deposit it into the [ETH Wrapper token](#eth-wrapper-token) contract.
+amount directly to trade with. To do so you would have to first deposit it into the [ETH token](#eth-tokens) contract.
 
 # Tokens
 
@@ -81,7 +81,7 @@ Maker registry. Currently those are the MKR, ETH and DAI tokens.
 
 # Allowance
 
-For the MakerOTC dapp to be able to access your token funds for buying and/or selling, you need to first grant it access to withdraw from your personal
+For the MakerOTC Dapp to be able to access your token funds for buying and/or selling, you need to first grant it access to withdraw from your personal
 account by setting the allowance. This will specify the maximum that can be withdrawn, and will be reduced with each withdrawal. You can always update
 the allowance or disable it completely by setting it to `0`. This might seem confusing initially, but this token access pattern is common practice for
 all [EIP-20 tokens](https://github.com/ethereum/EIPs/issues/20).
@@ -111,7 +111,7 @@ To place a new market order you can enter the type (buy/sell), the quote currenc
 automatically. Be aware that an order created this way will NOT match against any open orders in the order book; if you want that you'll have to select
 them from the orderbook instead of creating a new order.
 
-# ETH Wrapper Token
+# ETH Tokens
 
-To be able to trade ETH, you first have to deposit it into the [EIP-20 standard token](https://github.com/ethereum/EIPs/issues/20) compliant ETH Wrapper
+To be able to trade ETH, you first have to deposit it into the [EIP-20 standard token](https://github.com/ethereum/EIPs/issues/20) compliant ETH Token
 contract. You can deposit and withdraw from it and your ETH account using this form.
