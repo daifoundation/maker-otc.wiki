@@ -1,6 +1,6 @@
 **Warning! MakerOTC is undergoing alpha testing: Proceed at your own risk, and use only small amounts of ETH and MKR.**
 
-The MakerOTC dapp can be accessed via http://makerdao.github.io/maker-otc/
+The MakerOTC dapp can be accessed via http://mkr.market/maker-otc/
 
 Please report any issues on https://github.com/MakerDAO/maker-otc/issues
 
@@ -13,7 +13,7 @@ The "Simple Market" implementation doesn't have a matching engine, but someone c
 
 # Network
 
-The MakerOTC dapp can be accessed via http://makerdao.github.io/maker-otc/
+The MakerOTC dapp can be accessed via http://mkr.market/maker-otc/
 
 You'll need to run a local Ethereum client, such as `geth`. In the future the dapp can be accessed directly from within Mist, MetaMask and whatever
 (light) clients Consensys and EthCore will come up with.
@@ -24,7 +24,7 @@ detect the network that your client is connected to and access the right contrac
 You can start the `geth` client as following, to allow MakerOTC to connect to the Ethereum main blockchain:
 
 ```
-geth --rpc --rpccorsdomain http://makerdao.github.io
+geth --rpc --rpccorsdomain http://mkr.market
 ```
 
 This will open up the JSONRPC interface (on the default port and interface http://localhost:8545/), and allow Cross-Origin Resource Sharing (CORS) by the
@@ -34,7 +34,7 @@ and run the frontend locally instead.
 If you want to access the Ethereum "morden" testnet, you should add the `--testnet` argument to the `geth` executable call:
 
 ```
-geth --rpc --rpccorsdomain http://makerdao.github.io --testnet
+geth --rpc --rpccorsdomain http://mkr.market --testnet
 ```
 
 ### Unlocking
